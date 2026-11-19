@@ -1,50 +1,23 @@
-import { useState, useEffect, useRef } from 'react'
-import './App.css'
-import { Navbar } from './components/ui/Navbar'
-import { Hero } from './components/ui/Hero'
-import { About } from './components/ui/About'
-import { Work } from './components/ui/Work'
-import { Experince } from './components/ui/Experince'
-import { Connect } from './components/ui/Connect'
-import { Footer } from './components/ui/Footer'
+import Nav from './components/Nav'
+import Hero from './components/Hero'
+import Story from './components/Story'
+import Now from './components/Now'
+import Work from './components/Work'
+import About from './components/About'
+import Connect from './components/Connect'
 
-function App() {
-  const heroRef = useRef(null);
-  const [isHeroInView, setIsHeroInView] = useState(true); // default: Hero is visible
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        setIsHeroInView(entry.isIntersecting);
-      },
-      {
-        root: null,
-        threshold: 0.5, // Adjust based on when you want the layout to switch
-      }
-    );
-
-    if (heroRef.current) {
-      observer.observe(heroRef.current);
-    }
-
-    return () => {
-      if (heroRef.current) observer.unobserve(heroRef.current);
-    };
-  }, []);
-
+export default function App() {
   return (
-    <>
-      <Navbar isHeroInView={isHeroInView} />
-      <div ref={heroRef}>
+    <div className="grain">
+      <Nav />
+      <main>
         <Hero />
-      </div>
-      <About />
-      <Work />
-      <Experince />
-      <Connect/>
-      <Footer/>
-    </>
+        <Story />
+        <Now />
+        <Work />
+        <About />
+      </main>
+      <Connect />
+    </div>
   )
 }
-
-export default App;
