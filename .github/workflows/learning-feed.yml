@@ -1,0 +1,35 @@
+name: Refresh learning feed
+
+on:
+  schedule:
+    # 00:30 UTC = 06:00 IST, every day
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch feeds and write learning.json
+        run: node scripts/fetch-learning.mjs
+
+      - name: Commit if the feed changed
+        run: |
+          if git diff --quiet -- public/data/learning.json; then
+            echo "No changes to the learning feed."
+            exit 0
+          fi
+          git config user.name "learning-feed-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/learning.json
+          git commit -m "chore: refresh learning feed"
+          git push

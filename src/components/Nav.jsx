@@ -5,6 +5,7 @@ const links = [
   ['Story', '#story'],
   ['Now', '#now'],
   ['Work', '#work'],
+  ['Learning', '/learning/'],
   ['Connect', '#connect'],
 ]
 

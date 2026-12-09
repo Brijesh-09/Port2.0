@@ -13,4 +13,12 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'), // <-- sets "@" to your src folder
     },
   },
+  build: {
+    rollupOptions: {
+      input: {
+        main: path.resolve(__dirname, 'index.html'),
+        learning: path.resolve(__dirname, 'learning/index.html'), // /learning page
+      },
+    },
+  },
 });
