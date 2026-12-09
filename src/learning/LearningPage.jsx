@@ -63,8 +63,8 @@ export default function LearningPage() {
             Keep up, <span className="italic">on purpose</span>.
           </h1>
           <p className="mt-8 text-bone/70 text-lg leading-relaxed max-w-2xl">
-            Recent posts from cloud, Kubernetes, CI/CD and security blogs, filtered for DevSecOps and SRE topics.
-            Every item links to the original post.
+            Recent posts on cloud, Kubernetes, CI/CD, security and AI infrastructure, filtered for DevSecOps and SRE
+            work. Every item links to the original post.
           </p>
 
           <p className="mt-8 font-mono text-xs text-mute">

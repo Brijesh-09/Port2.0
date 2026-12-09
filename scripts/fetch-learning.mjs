@@ -13,8 +13,8 @@ const root = path.resolve(here, '..')
 const SOURCES_FILE = path.join(here, 'learning-sources.json')
 const OUT_FILE = path.join(root, 'public', 'data', 'learning.json')
 
-const WINDOW_DAYS = 21
-const MAX_ITEMS = 80
+const WINDOW_DAYS = 14
+const MAX_ITEMS = 40
 const TIMEOUT_MS = 15000
 const USER_AGENT = 'brijeshkori-learning-feed/1.0 (+https://brijeshkori.in)'
 
