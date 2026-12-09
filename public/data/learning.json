@@ -1,8 +1,322 @@
 {
-  "generatedAt": null,
-  "windowDays": 21,
-  "topics": [],
-  "sources": [],
+  "generatedAt": "2026-12-09T11:33:22.876Z",
+  "windowDays": 14,
+  "topics": [
+    "Kubernetes",
+    "IaC",
+    "CI/CD",
+    "Security",
+    "Observability",
+    "Cloud",
+    "AI Systems"
+  ],
+  "sources": [
+    {
+      "name": "AWS News Blog",
+      "category": "Cloud"
+    },
+    {
+      "name": "Kubernetes Blog",
+      "category": "Kubernetes"
+    },
+    {
+      "name": "CNCF Blog",
+      "category": "Kubernetes"
+    },
+    {
+      "name": "GitHub Blog",
+      "category": "CI/CD"
+    },
+    {
+      "name": "HashiCorp Blog",
+      "category": "IaC"
+    },
+    {
+      "name": "Grafana Blog",
+      "category": "Observability"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "category": "AI Systems"
+    },
+    {
+      "name": "NVIDIA Developer Blog",
+      "category": "AI Systems"
+    },
+    {
+      "name": "Cloudflare Blog",
+      "category": "Security"
+    },
+    {
+      "name": "Google Security Blog",
+      "category": "Security"
+    },
+    {
+      "name": "Microsoft Security Blog",
+      "category": "Security"
+    },
+    {
+      "name": "BleepingComputer",
+      "category": "Security"
+    },
+    {
+      "name": "Hacker News (200+ points)",
+      "category": "Community"
+    }
+  ],
   "failedSources": [],
-  "items": []
+  "items": [
+    {
+      "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+      "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+      "source": "HashiCorp Blog",
+      "category": "IaC",
+      "published": "2026-12-11T14:00:00.000Z",
+      "topics": [
+        "IaC"
+      ]
+    },
+    {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-09T11:00:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-08T20:55:48.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-08T19:57:30.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-08T19:55:16.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-08T18:55:03.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "source": "NVIDIA Developer Blog",
+      "category": "AI Systems",
+      "published": "2026-12-08T18:23:01.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-08T11:43:29.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "source": "NVIDIA Developer Blog",
+      "category": "AI Systems",
+      "published": "2026-12-04T16:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
+      "url": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-03T19:36:44.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "What’s new in Microsoft Security: December 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "published": "2026-12-03T17:00:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
+      "url": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-02T17:03:57.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "AWS helps agents do more with your data",
+      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "source": "AWS News Blog",
+      "category": "Cloud",
+      "published": "2026-12-02T16:31:02.000Z",
+      "topics": [
+        "Cloud"
+      ]
+    },
+    {
+      "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
+      "url": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-02T12:00:00.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "source": "NVIDIA Developer Blog",
+      "category": "AI Systems",
+      "published": "2026-12-01T19:58:05.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "source": "Kubernetes Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-01T18:00:00.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "AWS builds for more ambitious agents",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "source": "AWS News Blog",
+      "category": "Cloud",
+      "published": "2026-12-01T17:52:24.000Z",
+      "topics": [
+        "Cloud"
+      ]
+    },
+    {
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "published": "2026-12-01T17:00:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "AWS is making a higher standard of security possible",
+      "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "source": "AWS News Blog",
+      "category": "Cloud",
+      "published": "2026-12-01T16:32:44.000Z",
+      "topics": [
+        "Security",
+        "Cloud"
+      ]
+    },
+    {
+      "title": "Building secure AI agent infrastructure with OpenShell",
+      "url": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-01T10:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "AWS builds new paths from idea to app for developers",
+      "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "source": "AWS News Blog",
+      "category": "Cloud",
+      "published": "2026-12-01T03:30:48.000Z",
+      "topics": [
+        "Cloud"
+      ]
+    },
+    {
+      "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+      "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-11-30T21:25:45.000Z",
+      "topics": [
+        "Kubernetes",
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "category": "CI/CD",
+      "published": "2026-11-30T16:00:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Boundary 1.2 secures and enforces guardrails for AI agent access",
+      "url": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
+      "source": "HashiCorp Blog",
+      "category": "IaC",
+      "published": "2026-11-30T08:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "published": "2026-11-25T17:15:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    }
+  ]
 }
