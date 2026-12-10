@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:33:22.876Z",
+  "generatedAt": "2026-12-10T14:40:27.420Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -77,6 +77,197 @@
       ]
     },
     {
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "source": "Cloudflare Blog",
+      "category": "Security",
+      "published": "2026-12-10T14:00:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T12:15:11.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T10:52:26.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T09:44:22.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "category": "AI Systems",
+      "published": "2026-12-10T09:18:08.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T08:01:11.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T07:35:31.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-10T01:10:32.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+      "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-10T00:30:00.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-10T00:10:33.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-09T23:05:10.000Z",
+      "topics": [
+        "IaC",
+        "Security"
+      ]
+    },
+    {
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-09T20:57:15.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "source": "Cloudflare Blog",
+      "category": "Security",
+      "published": "2026-12-09T20:27:24.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-09T20:11:08.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Human review in Agent Observability: new functionality for when a judge isn't enough",
+      "url": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-09T19:12:32.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub Blog",
+      "category": "CI/CD",
+      "published": "2026-12-09T17:01:50.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more",
+      "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-09T15:25:20.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-09T15:01:11.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "source": "Cloudflare Blog",
+      "category": "Security",
+      "published": "2026-12-09T14:00:00.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
       "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
       "source": "BleepingComputer",
@@ -87,61 +278,11 @@
       ]
     },
     {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-08T20:55:48.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-08T19:57:30.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-08T19:55:16.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "New macOS malware hides remote access behind virtual display",
-      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-08T18:55:03.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
       "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
       "source": "NVIDIA Developer Blog",
       "category": "AI Systems",
       "published": "2026-12-08T18:23:01.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-08T11:43:29.000Z",
       "topics": [
         "AI Systems"
       ]
@@ -278,17 +419,6 @@
       ]
     },
     {
-      "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
-      "url": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
-      "source": "CNCF Blog",
-      "category": "Kubernetes",
-      "published": "2026-11-30T21:25:45.000Z",
-      "topics": [
-        "Kubernetes",
-        "AI Systems"
-      ]
-    },
-    {
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
       "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "source": "GitHub Blog",
@@ -306,16 +436,6 @@
       "published": "2026-11-30T08:00:00.000Z",
       "topics": [
         "AI Systems"
-      ]
-    },
-    {
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-      "source": "Microsoft Security Blog",
-      "category": "Security",
-      "published": "2026-11-25T17:15:00.000Z",
-      "topics": [
-        "Security"
       ]
     }
   ]
