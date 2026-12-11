@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:40:27.420Z",
+  "generatedAt": "2026-12-11T15:30:07.671Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -67,6 +67,16 @@
   "failedSources": [],
   "items": [
     {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-11T15:01:11.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
       "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
       "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
       "source": "HashiCorp Blog",
@@ -74,6 +84,150 @@
       "published": "2026-12-11T14:00:00.000Z",
       "topics": [
         "IaC"
+      ]
+    },
+    {
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "Cloudflare Blog",
+      "category": "Security",
+      "published": "2026-12-11T14:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+      "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-11T12:00:00.000Z",
+      "topics": [
+        "Observability",
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-11T10:58:58.000Z",
+      "topics": [
+        "Security",
+        "Observability"
+      ]
+    },
+    {
+      "title": "パナソニック コネクト、SaaS共通プラットフォームの統合可観測性基盤に「Grafana Cloud」を採用",
+      "url": "https://grafana.com/blog/jp-panasonic-connect-selects-grafana-cloud-as-the-unified-observability-platform/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-11T10:29:14.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-11T09:34:17.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-11T07:04:46.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T23:15:51.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub Blog",
+      "category": "CI/CD",
+      "published": "2026-12-10T22:01:44.000Z",
+      "topics": [
+        "Security",
+        "Observability"
+      ]
+    },
+    {
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T21:38:10.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T20:18:19.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T19:39:59.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-10T17:14:11.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+      "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-10T16:54:10.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+      "url": "https://grafana.com/blog/introducing-gavel-1/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-10T16:54:05.000Z",
+      "topics": [
+        "Observability",
+        "AI Systems"
       ]
     },
     {
@@ -107,16 +261,6 @@
       ]
     },
     {
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T09:44:22.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "source": "Hugging Face Blog",
@@ -124,36 +268,6 @@
       "published": "2026-12-10T09:18:08.000Z",
       "topics": [
         "AI Systems"
-      ]
-    },
-    {
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T08:01:11.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T07:35:31.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-10T01:10:32.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -167,37 +281,6 @@
       ]
     },
     {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-10T00:10:33.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-09T23:05:10.000Z",
-      "topics": [
-        "IaC",
-        "Security"
-      ]
-    },
-    {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-09T20:57:15.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
       "url": "https://blog.cloudflare.com/new-security-audit-skill/",
       "source": "Cloudflare Blog",
@@ -205,16 +288,6 @@
       "published": "2026-12-09T20:27:24.000Z",
       "topics": [
         "Security"
-      ]
-    },
-    {
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-09T20:11:08.000Z",
-      "topics": [
-        "AI Systems"
       ]
     },
     {
@@ -248,16 +321,6 @@
       ]
     },
     {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-09T15:01:11.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
       "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
       "source": "Cloudflare Blog",
@@ -265,16 +328,6 @@
       "published": "2026-12-09T14:00:00.000Z",
       "topics": [
         "Observability"
-      ]
-    },
-    {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-09T11:00:00.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -399,16 +452,6 @@
       ]
     },
     {
-      "title": "Building secure AI agent infrastructure with OpenShell",
-      "url": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
-      "source": "CNCF Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-01T10:00:00.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
       "title": "AWS builds new paths from idea to app for developers",
       "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
       "source": "AWS News Blog",
@@ -426,16 +469,6 @@
       "published": "2026-11-30T16:00:00.000Z",
       "topics": [
         "Security"
-      ]
-    },
-    {
-      "title": "Boundary 1.2 secures and enforces guardrails for AI agent access",
-      "url": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
-      "source": "HashiCorp Blog",
-      "category": "IaC",
-      "published": "2026-11-30T08:00:00.000Z",
-      "topics": [
-        "AI Systems"
       ]
     }
   ]
