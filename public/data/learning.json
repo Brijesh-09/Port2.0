@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:30:07.671Z",
+  "generatedAt": "2026-12-12T14:57:19.152Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -66,6 +66,46 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "published": "2026-12-11T21:40:18.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-11T20:16:48.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-11T19:28:28.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-11T17:09:20.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
     {
       "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
       "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
@@ -180,36 +220,6 @@
       ]
     },
     {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T20:18:19.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T19:39:59.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T17:14:11.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
       "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
       "source": "Grafana Blog",
@@ -236,26 +246,6 @@
       "source": "Cloudflare Blog",
       "category": "Security",
       "published": "2026-12-10T14:00:00.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T12:15:11.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "Microsoft fixes printing issues triggered by security updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-10T10:52:26.000Z",
       "topics": [
         "Security"
       ]
@@ -469,6 +459,16 @@
       "published": "2026-11-30T16:00:00.000Z",
       "topics": [
         "Security"
+      ]
+    },
+    {
+      "title": "Boundary 1.2 secures and enforces guardrails for AI agent access",
+      "url": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
+      "source": "HashiCorp Blog",
+      "category": "IaC",
+      "published": "2026-11-30T08:00:00.000Z",
+      "topics": [
+        "AI Systems"
       ]
     }
   ]
