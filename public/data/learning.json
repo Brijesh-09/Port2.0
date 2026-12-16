@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:41:56.952Z",
+  "generatedAt": "2026-12-16T11:50:20.670Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -64,14 +64,36 @@
       "category": "Community"
     }
   ],
-  "failedSources": [],
+  "failedSources": [
+    "Hacker News (200+ points)"
+  ],
   "items": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-15T16:03:32.000Z",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T08:29:14.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T07:19:18.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-15T20:53:52.000Z",
       "topics": [
         "Security"
       ]
@@ -137,16 +159,6 @@
       ]
     },
     {
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-14T20:59:49.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
       "source": "Microsoft Security Blog",
@@ -167,16 +179,6 @@
       ]
     },
     {
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-14T16:36:17.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
       "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
       "source": "AWS News Blog",
@@ -184,16 +186,6 @@
       "published": "2026-12-14T16:30:02.000Z",
       "topics": [
         "Cloud"
-      ]
-    },
-    {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-14T15:01:11.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -417,16 +409,6 @@
       "published": "2026-12-02T16:31:02.000Z",
       "topics": [
         "Cloud"
-      ]
-    },
-    {
-      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-      "source": "NVIDIA Developer Blog",
-      "category": "AI Systems",
-      "published": "2026-12-01T19:58:05.000Z",
-      "topics": [
-        "Security"
       ]
     }
   ]
