@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T11:50:20.670Z",
+  "generatedAt": "2026-12-17T06:16:25.514Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -64,10 +64,109 @@
       "category": "Community"
     }
   ],
-  "failedSources": [
-    "Hacker News (200+ points)"
-  ],
+  "failedSources": [],
   "items": [
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T22:32:21.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T21:37:40.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T20:46:03.000Z",
+      "topics": [
+        "Security",
+        "Observability"
+      ]
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T20:42:34.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T19:04:36.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-16T18:45:47.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "GitHub Blog",
+      "category": "CI/CD",
+      "published": "2026-12-16T17:31:44.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Grafana Assistant's new built-in skills: reduce the context switching to better fit how you work",
+      "url": "https://grafana.com/blog/grafana-assistant-s-new-built-in-skills-reduce-the-context-switching-to-better-fit-how-you-work/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-16T17:27:43.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T15:28:51.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-16T13:01:09.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
     {
       "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
@@ -89,23 +188,13 @@
       ]
     },
     {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-15T20:53:52.000Z",
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "source": "Kubernetes Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-16T00:00:00.000Z",
       "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-15T16:00:30.000Z",
-      "topics": [
-        "Security"
+        "Kubernetes"
       ]
     },
     {
@@ -116,36 +205,6 @@
       "published": "2026-12-15T16:00:00.000Z",
       "topics": [
         "AI Systems"
-      ]
-    },
-    {
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-15T15:01:11.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-15T08:55:30.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-15T07:29:12.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -389,26 +448,6 @@
       "published": "2026-12-03T17:00:00.000Z",
       "topics": [
         "Security"
-      ]
-    },
-    {
-      "title": "agento11y: open source safety and observability for local coding agents, by Grafana Labs",
-      "url": "https://grafana.com/blog/agento11y-open-source-safety-and-observability-for-local-coding-agents-by-grafana-labs/",
-      "source": "Grafana Blog",
-      "category": "Observability",
-      "published": "2026-12-02T17:03:57.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "AWS helps agents do more with your data",
-      "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
-      "source": "AWS News Blog",
-      "category": "Cloud",
-      "published": "2026-12-02T16:31:02.000Z",
-      "topics": [
-        "Cloud"
       ]
     }
   ]
