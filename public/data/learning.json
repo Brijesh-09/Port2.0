@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:16:25.514Z",
+  "generatedAt": "2026-12-18T05:41:07.846Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -67,6 +67,136 @@
   "failedSources": [],
   "items": [
     {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-17T20:44:55.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-17T20:19:23.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "category": "AI Systems",
+      "published": "2026-12-17T19:24:18.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-17T19:24:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "source": "Kubernetes Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-17T18:30:00.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "source": "NVIDIA Developer Blog",
+      "category": "AI Systems",
+      "published": "2026-12-17T18:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-17T17:32:37.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-17T15:01:11.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-17T14:27:54.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-17T14:22:02.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
+      "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-17T12:30:00.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-17T11:19:46.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-17T10:00:00.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "source": "BleepingComputer",
@@ -98,36 +228,6 @@
       ]
     },
     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T20:42:34.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T19:04:36.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-16T18:45:47.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "How to use evals to make GitHub Copilot more effective",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "source": "GitHub Blog",
@@ -145,46 +245,6 @@
       "published": "2026-12-16T17:27:43.000Z",
       "topics": [
         "Observability"
-      ]
-    },
-    {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T15:28:51.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T13:01:09.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T08:29:14.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T07:19:18.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -408,46 +468,6 @@
       "published": "2026-12-09T14:00:00.000Z",
       "topics": [
         "Observability"
-      ]
-    },
-    {
-      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
-      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-      "source": "NVIDIA Developer Blog",
-      "category": "AI Systems",
-      "published": "2026-12-08T18:23:01.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
-      "source": "NVIDIA Developer Blog",
-      "category": "AI Systems",
-      "published": "2026-12-04T16:00:00.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
-      "url": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/",
-      "source": "Grafana Blog",
-      "category": "Observability",
-      "published": "2026-12-03T19:36:44.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "What’s new in Microsoft Security: December 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-      "source": "Microsoft Security Blog",
-      "category": "Security",
-      "published": "2026-12-03T17:00:00.000Z",
-      "topics": [
-        "Security"
       ]
     }
   ]
