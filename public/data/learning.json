@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:41:07.846Z",
+  "generatedAt": "2026-12-19T05:30:52.614Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -67,11 +67,101 @@
   "failedSources": [],
   "items": [
     {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-18T22:41:27.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-18T21:11:31.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
       "source": "Hacker News (200+ points)",
       "category": "Community",
-      "published": "2026-12-17T20:44:55.000Z",
+      "published": "2026-12-18T20:56:56.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "source": "Kubernetes Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-18T18:30:00.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "source": "NVIDIA Developer Blog",
+      "category": "AI Systems",
+      "published": "2026-12-18T17:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
+      "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-18T16:57:43.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare Blog",
+      "category": "Security",
+      "published": "2026-12-18T16:45:08.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-18T11:24:48.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-18T10:20:40.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-18T08:13:51.000Z",
       "topics": [
         "Security"
       ]
@@ -147,83 +237,12 @@
       ]
     },
     {
-      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-17T14:27:54.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-17T14:22:02.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
       "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
       "source": "CNCF Blog",
       "category": "Kubernetes",
       "published": "2026-12-17T12:30:00.000Z",
       "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-17T11:19:46.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-17T10:00:00.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T22:32:21.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T21:37:40.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-16T20:46:03.000Z",
-      "topics": [
-        "Security",
         "Observability"
       ]
     },
@@ -411,16 +430,6 @@
       ]
     },
     {
-      "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
-      "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
-      "source": "CNCF Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-10T00:30:00.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
       "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
       "url": "https://blog.cloudflare.com/new-security-audit-skill/",
       "source": "Cloudflare Blog",
@@ -456,16 +465,6 @@
       "source": "Grafana Blog",
       "category": "Observability",
       "published": "2026-12-09T15:25:20.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-      "source": "Cloudflare Blog",
-      "category": "Security",
-      "published": "2026-12-09T14:00:00.000Z",
       "topics": [
         "Observability"
       ]
