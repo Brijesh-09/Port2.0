@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:30:52.614Z",
+  "generatedAt": "2026-12-20T05:25:48.426Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -67,6 +67,36 @@
   "failedSources": [],
   "items": [
     {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-19T15:26:32.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-19T15:17:34.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-19T15:15:45.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "source": "BleepingComputer",
@@ -82,16 +112,6 @@
       "source": "BleepingComputer",
       "category": "Security",
       "published": "2026-12-18T21:11:31.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-18T20:56:56.000Z",
       "topics": [
         "Security"
       ]
@@ -222,16 +242,6 @@
       "source": "BleepingComputer",
       "category": "Security",
       "published": "2026-12-17T17:32:37.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-17T15:01:11.000Z",
       "topics": [
         "Security"
       ]
@@ -457,16 +467,6 @@
       "published": "2026-12-09T17:01:50.000Z",
       "topics": [
         "Security"
-      ]
-    },
-    {
-      "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more",
-      "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
-      "source": "Grafana Blog",
-      "category": "Observability",
-      "published": "2026-12-09T15:25:20.000Z",
-      "topics": [
-        "Observability"
       ]
     }
   ]
