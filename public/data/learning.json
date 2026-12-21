@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:25:48.426Z",
+  "generatedAt": "2026-12-21T05:58:22.404Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -67,6 +67,16 @@
   "failedSources": [],
   "items": [
     {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-21T03:53:54.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
@@ -82,16 +92,6 @@
       "source": "BleepingComputer",
       "category": "Security",
       "published": "2026-12-19T15:17:34.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-19T15:15:45.000Z",
       "topics": [
         "Security"
       ]
@@ -234,16 +234,6 @@
       "published": "2026-12-17T18:00:00.000Z",
       "topics": [
         "AI Systems"
-      ]
-    },
-    {
-      "title": "Germany sends Android device alerts to Keenadu malware victims",
-      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-17T17:32:37.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -467,6 +457,16 @@
       "published": "2026-12-09T17:01:50.000Z",
       "topics": [
         "Security"
+      ]
+    },
+    {
+      "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more",
+      "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-09T15:25:20.000Z",
+      "topics": [
+        "Observability"
       ]
     }
   ]
