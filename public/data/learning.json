@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:58:22.404Z",
+  "generatedAt": "2026-12-22T06:53:55.177Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -66,6 +66,76 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-21T23:00:16.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-21T19:52:37.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "source": "Kubernetes Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-21T18:30:00.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "url": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-21T17:59:47.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-21T15:26:55.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-21T12:56:24.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-21T11:38:02.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
     {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -157,46 +227,6 @@
       ]
     },
     {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-18T11:24:48.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-18T10:20:40.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-18T08:13:51.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-17T20:19:23.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "source": "Hugging Face Blog",
@@ -204,16 +234,6 @@
       "published": "2026-12-17T19:24:18.000Z",
       "topics": [
         "AI Systems"
-      ]
-    },
-    {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-17T19:24:00.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -367,17 +387,6 @@
       ]
     },
     {
-      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
-      "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
-      "source": "CNCF Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-11T12:00:00.000Z",
-      "topics": [
-        "Observability",
-        "AI Systems"
-      ]
-    },
-    {
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
       "source": "GitHub Blog",
@@ -457,16 +466,6 @@
       "published": "2026-12-09T17:01:50.000Z",
       "topics": [
         "Security"
-      ]
-    },
-    {
-      "title": "Grafana 13.4 release: easier dashboard editing, new ways to work with Grafana Assistant, and more",
-      "url": "https://grafana.com/blog/grafana-13-4-release-all-the-latest-features/",
-      "source": "Grafana Blog",
-      "category": "Observability",
-      "published": "2026-12-09T15:25:20.000Z",
-      "topics": [
-        "Observability"
       ]
     }
   ]
