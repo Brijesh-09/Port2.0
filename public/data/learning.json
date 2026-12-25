@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:30:14.841Z",
+  "generatedAt": "2026-12-25T06:37:42.008Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -66,6 +66,36 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-24T20:35:45.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-24T14:00:43.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-24T13:02:50.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
@@ -152,16 +182,6 @@
       "source": "BleepingComputer",
       "category": "Security",
       "published": "2026-12-22T22:32:06.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-22T21:25:12.000Z",
       "topics": [
         "Security"
       ]
@@ -382,58 +402,6 @@
       "source": "Cloudflare Blog",
       "category": "Security",
       "published": "2026-12-11T14:00:00.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "Update on the May 2026 GitHub security incident",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "source": "GitHub Blog",
-      "category": "CI/CD",
-      "published": "2026-12-10T22:01:44.000Z",
-      "topics": [
-        "Security",
-        "Observability"
-      ]
-    },
-    {
-      "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
-      "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
-      "source": "Grafana Blog",
-      "category": "Observability",
-      "published": "2026-12-10T16:54:10.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
-      "url": "https://grafana.com/blog/introducing-gavel-1/",
-      "source": "Grafana Blog",
-      "category": "Observability",
-      "published": "2026-12-10T16:54:05.000Z",
-      "topics": [
-        "Observability",
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-      "source": "Cloudflare Blog",
-      "category": "Security",
-      "published": "2026-12-10T14:00:00.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face Blog",
-      "category": "AI Systems",
-      "published": "2026-12-10T09:18:08.000Z",
       "topics": [
         "AI Systems"
       ]
