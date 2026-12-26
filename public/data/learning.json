@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:37:42.008Z",
+  "generatedAt": "2026-12-26T06:21:11.616Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -66,6 +66,26 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-25T15:49:54.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-25T12:00:00.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -172,16 +192,6 @@
       "source": "Microsoft Security Blog",
       "category": "Security",
       "published": "2026-12-23T02:43:08.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-22T22:32:06.000Z",
       "topics": [
         "Security"
       ]
@@ -297,16 +307,6 @@
       ]
     },
     {
-      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
-      "url": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
-      "source": "CNCF Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-17T12:30:00.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
       "title": "How to use evals to make GitHub Copilot more effective",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "source": "GitHub Blog",
@@ -384,26 +384,6 @@
       "published": "2026-12-14T16:30:02.000Z",
       "topics": [
         "Cloud"
-      ]
-    },
-    {
-      "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
-      "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
-      "source": "HashiCorp Blog",
-      "category": "IaC",
-      "published": "2026-12-11T14:00:00.000Z",
-      "topics": [
-        "IaC"
-      ]
-    },
-    {
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "source": "Cloudflare Blog",
-      "category": "Security",
-      "published": "2026-12-11T14:00:00.000Z",
-      "topics": [
-        "AI Systems"
       ]
     }
   ]
