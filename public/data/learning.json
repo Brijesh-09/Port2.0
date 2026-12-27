@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T06:21:11.616Z",
+  "generatedAt": "2026-12-27T06:09:55.633Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -67,13 +67,13 @@
   "failedSources": [],
   "items": [
     {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-25T15:49:54.000Z",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-26T15:32:34.000Z",
       "topics": [
-        "AI Systems"
+        "Security"
       ]
     },
     {
@@ -162,26 +162,6 @@
       "source": "BleepingComputer",
       "category": "Security",
       "published": "2026-12-23T13:54:39.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-23T10:40:05.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-23T09:34:17.000Z",
       "topics": [
         "Security"
       ]
