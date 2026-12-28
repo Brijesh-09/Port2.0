@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:09:55.633Z",
+  "generatedAt": "2026-12-28T07:06:06.191Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -64,8 +64,30 @@
       "category": "Community"
     }
   ],
-  "failedSources": [],
+  "failedSources": [
+    "Hacker News (200+ points)"
+  ],
   "items": [
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-27T16:40:59.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-27T15:37:46.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
     {
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
@@ -144,26 +166,6 @@
       "published": "2026-12-23T18:30:00.000Z",
       "topics": [
         "Kubernetes"
-      ]
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-23T15:00:10.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-23T13:54:39.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
