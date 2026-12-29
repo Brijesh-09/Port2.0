@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T07:06:06.191Z",
+  "generatedAt": "2026-12-29T07:29:42.312Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -64,10 +64,89 @@
       "category": "Community"
     }
   ],
-  "failedSources": [
-    "Hacker News (200+ points)"
-  ],
+  "failedSources": [],
   "items": [
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-29T04:13:21.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-28T22:51:08.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-28T21:37:41.000Z",
+      "topics": [
+        "Security",
+        "Observability"
+      ]
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-28T19:59:35.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Grafana Labs: Top 10 moments of 2026",
+      "url": "https://grafana.com/blog/grafana-labs-top-10-moments-of-2026/",
+      "source": "Grafana Blog",
+      "category": "Observability",
+      "published": "2026-12-28T17:06:02.000Z",
+      "topics": [
+        "Observability"
+      ]
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "Hacker News (200+ points)",
+      "category": "Community",
+      "published": "2026-12-28T17:00:54.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-28T15:45:22.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API",
+      "url": "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-28T12:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
     {
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -114,46 +193,6 @@
       "source": "BleepingComputer",
       "category": "Security",
       "published": "2026-12-24T20:35:45.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-24T14:00:43.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-24T13:02:50.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-23T20:56:29.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-23T18:33:14.000Z",
       "topics": [
         "Security"
       ]
@@ -326,46 +365,6 @@
       "published": "2026-12-15T16:00:00.000Z",
       "topics": [
         "AI Systems"
-      ]
-    },
-    {
-      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-      "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-      "source": "Kubernetes Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-15T00:00:00.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-      "source": "Microsoft Security Blog",
-      "category": "Security",
-      "published": "2026-12-14T18:45:07.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
-      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-      "source": "NVIDIA Developer Blog",
-      "category": "AI Systems",
-      "published": "2026-12-14T17:00:00.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
-      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
-      "source": "AWS News Blog",
-      "category": "Cloud",
-      "published": "2026-12-14T16:30:02.000Z",
-      "topics": [
-        "Cloud"
       ]
     }
   ]
