@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:29:42.312Z",
+  "generatedAt": "2026-12-30T06:56:16.773Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -67,13 +67,94 @@
   "failedSources": [],
   "items": [
     {
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-29T04:13:21.000Z",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-29T20:36:45.000Z",
       "topics": [
-        "Observability"
+        "Security"
+      ]
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-29T19:17:32.000Z",
+      "topics": [
+        "Security",
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "source": "Kubernetes Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-29T18:30:00.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "category": "CI/CD",
+      "published": "2026-12-29T16:00:00.000Z",
+      "topics": [
+        "AI Systems"
+      ]
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-29T15:00:16.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-29T12:28:42.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails",
+      "url": "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/",
+      "source": "CNCF Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-29T12:00:00.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-29T09:16:32.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-29T08:14:58.000Z",
+      "topics": [
+        "Security"
       ]
     },
     {
@@ -118,16 +199,6 @@
       ]
     },
     {
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "source": "Hacker News (200+ points)",
-      "category": "Community",
-      "published": "2026-12-28T17:00:54.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
       "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
       "source": "BleepingComputer",
@@ -148,36 +219,6 @@
       ]
     },
     {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-27T16:40:59.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-27T15:37:46.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-26T15:32:34.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
       "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
       "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
       "source": "CNCF Blog",
@@ -185,16 +226,6 @@
       "published": "2026-12-25T12:00:00.000Z",
       "topics": [
         "Observability"
-      ]
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-24T20:35:45.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -345,26 +376,6 @@
       "published": "2026-12-16T17:27:43.000Z",
       "topics": [
         "Observability"
-      ]
-    },
-    {
-      "title": "Kubernetes v1.38: The Lotus of the Heart",
-      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-      "source": "Kubernetes Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-16T00:00:00.000Z",
-      "topics": [
-        "Kubernetes"
-      ]
-    },
-    {
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "source": "NVIDIA Developer Blog",
-      "category": "AI Systems",
-      "published": "2026-12-15T16:00:00.000Z",
-      "topics": [
-        "AI Systems"
       ]
     }
   ]
