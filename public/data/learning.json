@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:58:17.702Z",
+  "generatedAt": "2027-01-01T07:22:51.850Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -64,10 +64,48 @@
       "category": "Community"
     }
   ],
-  "failedSources": [
-    "Hacker News (200+ points)"
-  ],
+  "failedSources": [],
   "items": [
+    {
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "source": "Kubernetes Blog",
+      "category": "Kubernetes",
+      "published": "2026-12-31T18:30:00.000Z",
+      "topics": [
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-31T16:14:11.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-31T15:49:47.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2026-12-31T14:45:30.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
     {
       "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
       "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
@@ -127,26 +165,6 @@
       "published": "2026-12-29T16:00:00.000Z",
       "topics": [
         "AI Systems"
-      ]
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-29T15:00:16.000Z",
-      "topics": [
-        "Security"
-      ]
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-29T12:28:42.000Z",
-      "topics": [
-        "Security"
       ]
     },
     {
@@ -277,36 +295,6 @@
       "published": "2026-12-18T16:45:08.000Z",
       "topics": [
         "Observability"
-      ]
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face Blog",
-      "category": "AI Systems",
-      "published": "2026-12-17T19:24:18.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-      "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-      "source": "Kubernetes Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-17T18:30:00.000Z",
-      "topics": [
-        "Kubernetes"
-      ]
-    },
-    {
-      "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch",
-      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-      "source": "NVIDIA Developer Blog",
-      "category": "AI Systems",
-      "published": "2026-12-17T18:00:00.000Z",
-      "topics": [
-        "AI Systems"
       ]
     }
   ]
