@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:22:51.850Z",
+  "generatedAt": "2027-01-02T06:52:44.155Z",
   "windowDays": 14,
   "topics": [
     "Kubernetes",
@@ -66,6 +66,16 @@
   ],
   "failedSources": [],
   "items": [
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "category": "Security",
+      "published": "2027-01-01T13:31:39.000Z",
+      "topics": [
+        "Security"
+      ]
+    },
     {
       "title": "Kubernetes v1.38: Reporting Node Drain Progress",
       "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
@@ -134,17 +144,6 @@
       "published": "2026-12-29T20:36:45.000Z",
       "topics": [
         "Security"
-      ]
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
-      "category": "Security",
-      "published": "2026-12-29T19:17:32.000Z",
-      "topics": [
-        "Security",
-        "AI Systems"
       ]
     },
     {
@@ -255,46 +254,6 @@
       "published": "2026-12-21T18:30:00.000Z",
       "topics": [
         "Kubernetes"
-      ]
-    },
-    {
-      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-      "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-      "source": "Kubernetes Blog",
-      "category": "Kubernetes",
-      "published": "2026-12-18T18:30:00.000Z",
-      "topics": [
-        "Kubernetes"
-      ]
-    },
-    {
-      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
-      "source": "NVIDIA Developer Blog",
-      "category": "AI Systems",
-      "published": "2026-12-18T17:00:00.000Z",
-      "topics": [
-        "AI Systems"
-      ]
-    },
-    {
-      "title": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
-      "url": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/",
-      "source": "Grafana Blog",
-      "category": "Observability",
-      "published": "2026-12-18T16:57:43.000Z",
-      "topics": [
-        "Observability"
-      ]
-    },
-    {
-      "title": "Observing BGP during an RPKI outage",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "source": "Cloudflare Blog",
-      "category": "Security",
-      "published": "2026-12-18T16:45:08.000Z",
-      "topics": [
-        "Observability"
       ]
     }
   ]
